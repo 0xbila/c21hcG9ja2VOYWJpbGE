@@ -12,37 +12,41 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Nabila =====
-[1]Nabila      |09:22:34 | 01-01-2027| login OK @nabilawidiani | score=5210 rank=790
-[1]Nabila      |09:22:34 | 01-01-2027| serverTime=2027-01-01T09:22:34.000Z local=2027-01-01T09:22:34.580Z
+[1]Nabila      |08:50:04 | 02-01-2027| login OK @nabilawidiani | score=5240 rank=778
+[1]Nabila      |08:50:04 | 02-01-2027| serverTime=2027-01-02T08:50:04.000Z local=2027-01-02T08:50:04.820Z
 --> [1]Nabila menjalankan: Claim Daily
-[1]Nabila      |09:22:36 | 01-01-2027| daily: OK +10 poin score=5220
---> [1]Nabila menjalankan: Auto All Tasks (2 pending)
-[1]Nabila      |09:22:37 | 01-01-2027| [1/2] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/nabilawidiani/status/2138928287521353971
-[1]Nabila      |09:22:37 | 01-01-2027| delay 10s...
-[1]Nabila      |09:22:49 | 01-01-2027| [2/2] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/nabilawidiani/status/2138928523995154261
-[1]Nabila      |09:22:49 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Nabila      |09:22:50 | 01-01-2027| [1/1] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138833345228488 | proof=https://x.com/nabilawidiani/status/2138928669638151712
+[1]Nabila      |08:50:06 | 02-01-2027| daily: OK +10 poin score=5250
+--> [1]Nabila menjalankan: Auto All Tasks (4 pending)
+[1]Nabila      |08:50:07 | 02-01-2027| [1/4] 264ed7db (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213927875539070 | proof=https://x.com/nabilawidiani/status/2139282456677327592
+[1]Nabila      |08:50:07 | 02-01-2027| delay 10s...
+[1]Nabila      |08:50:18 | 02-01-2027| [2/4] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213927875539070 | proof=https://x.com/nabilawidiani/status/2139282599760846647
+[1]Nabila      |08:50:18 | 02-01-2027| delay 10s...
+[1]Nabila      |08:50:29 | 02-01-2027| [3/4] b239531e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213927875539070 | proof=https://x.com/nabilawidiani/status/2139282584186023270
+[1]Nabila      |08:50:29 | 02-01-2027| delay 10s...
+[1]Nabila      |08:50:41 | 02-01-2027| [4/4] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213927875539070 | proof=https://x.com/nabilawidiani/status/2139282917459980220
+[1]Nabila      |08:50:41 | 02-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Nabila      |08:50:42 | 02-01-2027| [1/1] 264ed7db (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2139278755390701 | proof=https://x.com/nabilawidiani/status/2139282838469100214
 --> [1]Nabila menjalankan: Watch Anime
-[1]Nabila      |09:22:50 | 01-01-2027| watch: semua video sudah completed
+[1]Nabila      |08:50:42 | 02-01-2027| watch: semua video sudah completed
 --> [1]Nabila menjalankan: Read Article
-[1]Nabila      |09:22:51 | 01-01-2027| news: 38/38 artikel selesai dibaca
-[1]Nabila      |09:22:51 | 01-01-2027| mint eligibility: {"userId":"1663685257810542592","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nabilawidiani","status":"submitted","revision":"7d9f2b31-3709-4f3a-b12e-645462e6
-[1]Nabila      |09:22:51 | 01-01-2027| news: semua artikel sudah dibaca
+[1]Nabila      |08:50:43 | 02-01-2027| news: 38/38 artikel selesai dibaca
+[1]Nabila      |08:50:43 | 02-01-2027| mint eligibility: {"userId":"1663685257810542592","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nabilawidiani","status":"submitted","revision":"7d9f2b31-3709-4f3a-b12e-645462e6
+[1]Nabila      |08:50:43 | 02-01-2027| news: semua artikel sudah dibaca
 --> [1]Nabila menjalankan: Quiz Anime
 --> [1]Nabila menjalankan: Music Missions (realtime, bisa lama!)
-[1]Nabila      |09:22:53 | 01-01-2027| music: kedua misi sudah tercapai, stop
-[1]Nabila      |09:22:53 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Nabila      |09:22:53 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Nabila      |09:22:53 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Nabila      |08:50:45 | 02-01-2027| music: kedua misi sudah tercapai, stop
+[1]Nabila      |08:50:45 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Nabila      |08:50:45 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Nabila      |08:50:45 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Nabila menjalankan: Claim Missions
-[1]Nabila      |09:22:53 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Nabila      |09:22:53 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Nabila      |09:22:53 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Nabila      |08:50:45 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Nabila      |08:50:45 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Nabila      |08:50:45 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Nabila menjalankan: Check Eligibility
 
 --- eligibility [1]Nabila ---
-  @nabilawidiani | score=5210 rank=790
-  tasks    [#############-------] 4/6
+  @nabilawidiani | score=5240 rank=778
+  tasks    [##########----------] 4/8
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -53,17 +57,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Nabila menjalankan: Read Manga
-[1]Nabila      |09:22:55 | 01-01-2027| manga: 0/13 chapter belum completed
+[1]Nabila      |08:50:47 | 02-01-2027| manga: 0/13 chapter belum completed
 --> [1]Nabila menjalankan: Get Gift
-[1]Nabila      |09:22:57 | 01-01-2027| gift: 3/12 belum diterima
-[1]Nabila      |09:22:58 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nabila      |09:23:00 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nabila      |09:23:03 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nabila      |08:50:48 | 02-01-2027| gift: 3/12 belum diterima
+[1]Nabila      |08:50:49 | 02-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nabila      |08:50:51 | 02-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nabila      |08:50:54 | 02-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Nabila menjalankan: Setup Profile
-[1]Nabila      |09:23:06 | 01-01-2027| profile: bio="https://x.com/nabilawidiani" fav=kagura rewardAt=1791684456
-[1]Nabila      |09:23:06 | 01-01-2027| profile: bonus sudah diklaim, skip
+[1]Nabila      |08:50:56 | 02-01-2027| profile: bio="https://x.com/nabilawidiani" fav=kagura rewardAt=1791684456
+[1]Nabila      |08:50:56 | 02-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Nabila menjalankan: Bind Wallet
-[1]Nabila      |09:23:06 | 01-01-2027| wallet: sudah terikat AkttAL6m2H... (solana)
+[1]Nabila      |08:50:57 | 02-01-2027| wallet: sudah terikat AkttAL6m2H... (solana)
 
 == RINGKASAN ==
-- Nabila: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Nabila: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
